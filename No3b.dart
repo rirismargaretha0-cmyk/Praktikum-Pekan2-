@@ -1,0 +1,16 @@
+var mhs1 = Map<String, String>.from(
+  identitas.map((key, value) => MapEntry(key, value.toString()))
+);
+mhs1['Nama'] = 'Nama Teman Saudara';
+mhs1['NIM'] = 'NIM Teman Saudara';
+mhs1['Kota'] = 'Bandung';
+
+var mhs2 = Map<dynamic, String>.from(
+  kampus.map((key, value) => MapEntry(key, value.toString()))
+);
+mhs2[2] = 'Fakultas Ilmu terapan';
+mhs2[10] = 'Telkom University';
+mhs2[15] = 'Kampus Utama';
+
+print(mhs1);
+print(mhs2);

@@ -1,0 +1,7 @@
+Konsep FIFO artinya elemen yang masuk pertama, keluar pertama.
+Pada kode di atas:
+Budi masuk pertama → akan keluar pertama kalau diproses.
+add('Dewi') menambah ke akhir (masuk paling akhir).
+addFirst('Eko') menambah ke depan (masuk mendahului lainnya).
+Jadi urutan antrean menggambarkan sistem antrian nyata, di mana orang yang datang lebih dulu akan dilayani lebih dulu.
+Tidak ada error karena penggunaan Queue sudah benar.

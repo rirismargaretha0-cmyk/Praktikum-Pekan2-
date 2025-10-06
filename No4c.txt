@@ -1,0 +1,4 @@
+Jika List<int> digunakan tanpa tanda tanya (?), maka akan error karena list tidak boleh berisi null.
+Solusi: ubah jadi List<int?> agar bisa menampung null.
+Setelah diperbaiki, program berjalan normal dengan hasil seperti di atas (4b).
+Jadi tidak error jika sudah pakai List<int?>.
